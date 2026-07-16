@@ -1,0 +1,63 @@
+*{
+    margin:0px;
+    
+}
+
+.container{
+    border: 2px solid rgb(0, 0, 0);
+}
+
+.panel{
+    width: 80%;
+    margin: auto;
+    height: auto;
+    border: 1px dashed black;
+}
+
+.input-form{
+    border: 5px solid #7e7e7efd;
+    background-color: rgb(99, 220, 236);
+    width: 600px;
+    height: 500px;
+    margin: auto;
+    margin-top: 20px;
+    padding: 10px;
+    border-radius: 10px;
+    font-size: 16px;
+    text-align: justify;
+}
+
+.outer_box{
+    border: 1px solid orange;
+    margin-top:10px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.button{
+    border: 1px solid orange;
+    margin-top:10px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+}
+.btn{
+    border: 1px solid orange;
+    margin-top:10px;
+    margin: auto;
+    padding: 10px;
+    border-radius: 10px;
+}
+
+.center{
+    text-align: center;
+    margin: auto;
+    color: rgb(5,5,110)
+}
+
+.err_msg{
+    text-align: center;
+    margin: auto;
+    color: maroon;
+}

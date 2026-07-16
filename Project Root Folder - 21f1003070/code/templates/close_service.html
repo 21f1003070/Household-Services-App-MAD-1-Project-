@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Close Service by Customer</title>
+    <link rel="stylesheet" href="/static/main.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js" integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+    <script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</head>
+<body>
+    <div id="container">
+        <div id="panel">
+            <div class="input-form" style="height:235px">
+            <h3 class="center">Close Service</h3>
+            <br>
+            <form method="POST">
+                <div class="mb-3">
+                    <label for="rating" class="form-label">Rating (out of 5)</label>
+                    <input type="number" class="form-control" name="rating" id="rating" required>
+                </div>
+                <div class="mb-3">
+                    <label for="remarks" class="form-label">Remarks</label>
+                    <input type="text" class="form-control" name="remarks" id="remarks" required>
+                </div>
+        
+                <div class="mb-3">
+                    <button type="submit" class="btn btn-primary">Close Service</button>
+                    <a href="/dashboard/customer/{{customer.customer_id}}" type="button" class="btn btn-primary">Cancel</a>
+                </div>
+            </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>  

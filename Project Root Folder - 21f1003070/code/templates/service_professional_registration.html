@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="/static/main.css"> <!--calling external sytles -->
+    <!--third party bootstrap-->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+    <title>Service Professional Signup Page</title>
+</head>
+<body>
+    <div id="container">
+        <div id="panel">
+            <h3 class="center">Welcome to SBM A_Z Household Services App</h3>
+            <div class="input-form" style="height: 980px;">
+            <h3 class="center">Service Professional Signup</h3>
+            <br>
+            <form action="/company-register/" enctype="multipart/form-data" method="POST">
+                <div class="mb-3">
+                    <label for="name" class="form-label">Company Name</label>
+                    <input type="text" class="form-control" id="name" name="name" placeholder="Write down the name of the company" required>
+                  </div>
+                <div class="mb-3">
+                  <label for="username" class="form-label">User Name(Email ID)</label>
+                  <input type="text" class="form-control" id="username" name="username" placeholder="Username must be the same as your Email ID" aria-describedby="userHelp" required>
+                </div>
+                <div class="mb-3">
+                  <label for="password" class="form-label">Password</label>
+                  <input type="password" class="form-control" id="" name="password" placeholder="Password (must be min 6 char long)" required>
+                </div>
+                <div class="mb-3">
+                    <label for="confirm_password" class="form-label">Confirm Password</label>
+                    <input type="password" class="form-control" id="confirm_password" name="confirm_password" placeholder="Must be the same as your password" required>
+                </div>
+                <div class="mb-3">
+                    <label for="type">Choose Service Type</label>
+                    <select id="inputState" class="form-select" name="type" placeholder="Select Available Services" required>
+                      <option selected></option>
+                          <option value="Salon">Salon</option>
+                          <option value="AC">AC</option>
+                          <option value="Kitchen">Kitchen</option>
+                          <option value="Washing Machine">Washing Machine</option>
+                          <option value="Automotive">Automotive</option>
+                          <option value="Plumbing">Plumbing</option>
+                          <option value="Painting">Painting</option>
+                    </select>
+                </div>
+                <div class="mb-3">
+                    <label for="Service" class="form-label">Service</label>
+                    <select name="service" id="service" class="form-select" required>
+                        <option selected></option>
+                        {% for s in services %}
+                            <option value="{{ s.service_id }}">{{ s.service_name }}</option>
+                        {% endfor %}
+                    </select>
+                </div>                       
+                <div class="mb-3">
+                    <label for="pin" class="form-label">Operating Pin Code</label>
+                    <input type="number" class="form-control" id="pincode" name="pincode" placeholder="Pincode (must be 6 char long)" pattern="[0-9]+" required>
+                </div>   
+                <div class="mb-3">
+                    <label for="contact" class="form-label">Contact No.</label>
+                    <input type="number" class="form-control" id="contact" name="contact" placeholder="Please write your Contact Number here" required>
+                </div>
+                <div class="mb-3">
+                    <label for="experience" class="form-label">Experience</label>
+                    <input type="number" class="form-control" id="experience" name="experience" placeholder="Experience (in Years)" >
+                </div> 
+                <div class="mb-3">
+                    <label for="upload_profile" class="form-label">Profile Doc</label>
+                    <input type="file" class="form-control" name="upload_profile" id="upload_profile">
+                </div>                               
+                <button type="submit" class="btn btn-success">Register</button>
+                Existing user? <a href="/login">Login Here</a>{{msg}}
+              </form>
+            </div>
+        </div>
+    </div>
+</body>
+</html>
